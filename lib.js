@@ -161,7 +161,7 @@ function rect(x,y,w,h) {
 }
 
 function screenclear() {
-  ctx.fillStyle = "#000000";
+  ctx.fillStyle = "#08011b";
   ctx.clearRect(0, 0, WIDTH, HEIGHT);
   rect(0,0,WIDTH,HEIGHT);
 }
