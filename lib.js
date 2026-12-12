@@ -30,7 +30,7 @@ function init() {
   direction = 0;
   size = 1;
 
-  id = setInterval(step, 100);
+  id = setInterval(step, 200);
 }
 
 function onKeyDown(evt) {
